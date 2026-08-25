@@ -1,0 +1,6 @@
+node_modules/
+backend/.env
+media/**/*.jpg
+media/**/*.png
+media/**/*.mp4
+!media/**/.gitkeep

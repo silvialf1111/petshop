@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huellitas Perú — Petshop online con envíos a todo el Perú</title>
+<meta name="description" content="Tienda virtual de mascotas con envíos a los 25 departamentos del Perú. Alimento, juguetes, accesorios e higiene para perros y gatos. Suscripción mensual con descuento y envío gratis.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== Barra superior ===== -->
+<div class="topbar">
+  🚚 Envío gratis en compras desde <b data-envio-gratis>S/ 150.00</b> · <span>Llegamos a los 25 departamentos del Perú</span>
+</div>
+
+<!-- ===== Header ===== -->
+<header class="header">
+  <div class="header-in">
+    <a href="#inicio" class="logo">
+      <span class="logo-mark">🐾</span>
+      <span>Huellitas <small>Perú · Petshop</small></span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#productos">Productos</a>
+      <a href="#video">Recomendaciones</a>
+      <a href="#suscripcion">Suscripción</a>
+      <a href="#blog">Blog</a>
+      <a href="#envios">Envíos</a>
+    </nav>
+
+    <div class="header-actions">
+      <label class="search">
+        🔍<input id="buscar" type="search" placeholder="Buscar producto…" aria-label="Buscar producto">
+      </label>
+      <button class="cart-btn" id="btn-carrito">
+        🛒 <span class="lbl">Carrito</span>
+        <span class="cart-count" id="cart-count" style="display:none">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Abrir menú">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section id="inicio" class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">🇵🇪 Envíos a nivel nacional</span>
+      <h1>Todo para tu mascota, <em>a la puerta de tu casa</em></h1>
+      <p class="lead">
+        Alimento, juguetes, accesorios e higiene seleccionados uno por uno.
+        Cada producto viene con mi recomendación de uso, para que no compres a ciegas.
+      </p>
+      <div class="hero-cta">
+        <a href="#productos" class="btn btn-primary btn-lg">Ver productos</a>
+        <a href="#video" class="btn btn-ghost btn-lg">▶ Ver mis recomendaciones</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>25</b><span>Departamentos</span></div>
+        <div><b>+2 800</b><span>Pedidos entregados</span></div>
+        <div><b>4.8★</b><span>Calificación promedio</span></div>
+        <div><b>24 h</b><span>Despacho en Lima</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-media mediabox">
+        <div class="ph">
+          <div class="ph-ico">🐶🐱</div>
+          <div class="ph-t">Foto principal pendiente</div>
+          <div class="ph-s">media/hero.jpg</div>
+        </div>
+        <img src="media/hero.jpg" alt="Mascotas felices" onerror="this.remove()">
+      </div>
+      <div class="hero-badge">
+        <span class="emoji">📦</span>
+        <div><b>Despacho en 24 h</b><span>Lima y Callao</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Confianza ===== -->
+<div class="trust">
+  <div class="wrap trust-grid">
+    <div class="trust-item"><span class="emoji">🚚</span><div><b>Envío a todo el Perú</b><span>Costa, sierra y selva. Gratis desde <span data-envio-gratis>S/ 150.00</span>.</span></div></div>
+    <div class="trust-item"><span class="emoji">📱</span><div><b>Paga como quieras</b><span>Yape, Plin, tarjeta, transferencia o contra entrega.</span></div></div>
+    <div class="trust-item"><span class="emoji">✅</span><div><b>Productos probados</b><span>Solo vendemos lo que usamos con nuestras propias mascotas.</span></div></div>
+    <div class="trust-item"><span class="emoji">💬</span><div><b>Asesoría real</b><span>Te ayudamos a elegir por WhatsApp antes de comprar.</span></div></div>
+  </div>
+</div>
+
+<!-- ===== Productos ===== -->
+<section id="productos" class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Catálogo</span>
+      <h2>Nuestros 10 productos recomendados</h2>
+      <p>Cada ficha incluye la descripción completa, las especificaciones y un consejo de uso para que le saques el máximo provecho.</p>
+    </div>
+
+    <div class="filters" id="filtros-wrap">
+      <div id="filtros" style="display:flex;gap:10px;flex-wrap:wrap"></div>
+      <div class="filters-right">
+        <span id="contador-prod" style="font-size:13.5px;color:var(--muted);font-weight:700"></span>
+        <select class="select" id="orden" aria-label="Ordenar productos">
+          <option value="destacados">Destacados</option>
+          <option value="precio-asc">Menor precio</option>
+          <option value="precio-desc">Mayor precio</option>
+          <option value="rating">Mejor calificados</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="grid-prod" id="grid-productos"></div>
+  </div>
+</section>
+
+<!-- ===== Video ===== -->
+<section id="video" class="sec video-sec">
+  <div class="wrap video-grid">
+    <div>
+      <div class="video-frame mediabox">
+        <div class="ph">
+          <div class="ph-ico">🎬</div>
+          <div class="ph-t">Video pendiente</div>
+          <div class="ph-s">media/video/recomendaciones.mp4</div>
+        </div>
+        <video controls preload="metadata" poster="media/video/poster.jpg"
+               onerror="this.remove()" style="position:absolute;inset:0">
+          <source src="media/video/recomendaciones.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+    <div>
+      <div class="sec-head" style="margin-bottom:24px">
+        <span class="eyebrow">En primera persona</span>
+        <h2>Te muestro cómo usar cada producto</h2>
+        <p>Grabé un video explicando qué compro, por qué lo compro y cómo se usa bien. Lo que ahorra plata no es el descuento, es no equivocarse de producto.</p>
+      </div>
+      <div class="video-list">
+        <div class="video-item"><span class="num">1</span><div><b>Alimento: cómo hacer el cambio</b><span>Los 7 días de transición, paso a paso</span></div></div>
+        <div class="video-item"><span class="num">2</span><div><b>Rascador y arena para gatos</b><span>Dónde ubicarlos para que sí los usen</span></div></div>
+        <div class="video-item"><span class="num">3</span><div><b>Higiene y paseo seguro</b><span>Cada cuánto bañar y cómo ajustar el collar</span></div></div>
+      </div>
+      <p style="margin-top:20px;font-size:13.5px;color:rgba(255,255,255,.55)">
+        Espacio reservado: deja el archivo en <code>media/video/recomendaciones.mp4</code> y aparece automáticamente.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Suscripción ===== -->
+<section id="suscripcion" class="sec">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Suscripción mensual</span>
+      <h2>Que nunca le falte nada, sin que tengas que acordarte</h2>
+      <p>Elige un plan y recibe descuento permanente, envío gratis a todo el Perú y una caja sorpresa cada mes. Cancelas cuando quieras.</p>
+    </div>
+    <div class="planes" id="grid-planes"></div>
+    <p style="text-align:center;margin-top:24px;font-size:14px;color:var(--muted)">
+      El descuento del plan se aplica automáticamente a todo lo que agregues al carrito.
+    </p>
+  </div>
+</section>
+
+<!-- ===== Blog ===== -->
+<section id="blog" class="sec" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Mini-blog</span>
+      <h2>Consejos para cuidar mejor a tu mascota</h2>
+      <p>Cosas que aprendimos atendiendo a miles de dueños. Lectura corta, aplicable hoy mismo.</p>
+    </div>
+    <div class="grid-blog" id="grid-blog"></div>
+  </div>
+</section>
+
+<!-- ===== Envíos ===== -->
+<section id="envios" class="sec envios">
+  <div class="wrap envios-grid">
+    <div>
+      <div class="sec-head">
+        <span class="eyebrow">Cobertura nacional</span>
+        <h2>Llegamos a los 25 departamentos</h2>
+        <p>Despachamos por agencia con número de seguimiento. Te avisamos por WhatsApp apenas sale tu paquete.</p>
+      </div>
+      <div class="envio-nota">
+        🎁 <div>Envío <b>gratis</b> en compras desde <span data-envio-gratis>S/ 150.00</span>, y siempre gratis para suscriptores.</div>
+      </div>
+      <div class="pagos">
+        <span class="pago">📱 Yape</span><span class="pago">📱 Plin</span>
+        <span class="pago">💳 Visa</span><span class="pago">💳 Mastercard</span>
+        <span class="pago">🏦 Transferencia</span><span class="pago">💵 Contra entrega (Lima)</span>
+      </div>
+    </div>
+    <div class="zonas" id="zonas"></div>
+  </div>
+</section>
+
+<!-- ===== Newsletter ===== -->
+<div class="news">
+  <h2>Recibe las ofertas antes que nadie</h2>
+  <p>Un correo por semana con descuentos reales, consejos de cuidado y los productos nuevos que vamos sumando.</p>
+  <form class="news-form" id="form-news">
+    <input type="email" placeholder="tucorreo@ejemplo.com" aria-label="Tu correo" required>
+    <button class="btn btn-dark btn-lg" type="submit">Quiero recibirlas</button>
+  </form>
+  <small>Sin spam. Puedes darte de baja cuando quieras.</small>
+</div>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="logo-mark">🐾</span><span>Huellitas <small>Perú · Petshop</small></span></div>
+        <p>Tienda virtual de productos para perros y gatos con envíos a todo el Perú. Vendemos solo lo que probamos.</p>
+      </div>
+      <div>
+        <h4>Tienda</h4>
+        <ul>
+          <li><a href="#productos">Todos los productos</a></li>
+          <li><a href="#suscripcion">Planes de suscripción</a></li>
+          <li><a href="#envios">Costos de envío</a></li>
+          <li><a href="#blog">Blog de mascotas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Ayuda</h4>
+        <ul>
+          <li><a href="#envios">Formas de pago</a></li>
+          <li><a href="#envios">Tiempos de entrega</a></li>
+          <li><a href="#">Cambios y devoluciones</a></li>
+          <li><a href="#">Términos y condiciones</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>💬 <a id="wa-link" href="#" target="_blank" rel="noopener">WhatsApp de atención</a></li>
+          <li>✉️ <a id="mail-link" href="#">hola@huellitasperu.pe</a></li>
+          <li>📷 <span id="ig-link">@huellitasperu</span></li>
+          <li>🕘 Lun a sáb · 9:00 a 19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="anio">2026</span> <span data-tienda>Huellitas Perú</span>. Hecho con 🐾 en Lima.</span>
+      <span>Precios en soles (S/), IGV incluido.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== Carrito ===== -->
+<aside class="drawer" id="drawer" aria-label="Carrito de compras">
+  <div class="drawer-head">
+    <h3>Tu carrito</h3>
+    <button class="icon-btn" id="cerrar-carrito" aria-label="Cerrar carrito">✕</button>
+  </div>
+  <div class="drawer-body" id="cart-body"></div>
+  <div class="drawer-foot" id="cart-foot"></div>
+</aside>
+
+<!-- ===== Modales ===== -->
+<div class="modal" id="modal-producto"><div class="modal-card"></div></div>
+<div class="modal" id="modal-post"><div class="modal-card"></div></div>
+<div class="modal" id="modal-checkout"><div class="modal-card sm"></div></div>
+
+<div class="overlay" id="overlay"></div>
+<div class="toast-wrap" id="toasts"></div>
+
+<a class="wa" id="wa-flotante" href="#suscripcion" aria-label="Escríbenos por WhatsApp">💬</a>
+<div class="api-flag" id="api-flag"><span class="led"></span><span class="txt">Cargando…</span></div>
+
+<script src="script.js"></script>
+</body>
+</html>
