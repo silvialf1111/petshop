@@ -43,3 +43,25 @@ Grábalo en horizontal para el video principal y de 30 a 60 segundos para los cl
 
 > ¿Quieres un clip en otro producto? Abre `script.js`, busca ese producto y escribe la ruta
 > en su campo `clip`. Si lo dejas en `""`, simplemente no se muestra.
+
+---
+
+## Licencia de las fotos
+
+Si publicas este proyecto (GitHub, portafolio, hosting), usa solo imágenes con
+licencia para uso comercial y sin atribución obligatoria:
+
+- **Unsplash** — https://unsplash.com
+- **Pexels** — https://pexels.com
+- **Pixabay** — https://pixabay.com
+
+**No uses Google Imágenes** ni fotos tomadas de webs de tiendas reales: casi siempre
+tienen derechos de autor y publicarlas es una infracción.
+
+Búsquedas que dan buenos resultados (en inglés hay mucho más material):
+`dog food bag` · `cat food` · `dog dental treats` · `cat litter` ·
+`cat tree scratching post` · `dog bed` · `dog toy ball` · `dog collar leash` ·
+`pet shampoo` · `pet water fountain`
+
+**Consejo:** elige las 10 con fondo claro y liso. La grilla se ve mucho más
+profesional cuando las fotos comparten estilo, aunque sean de autores distintos.

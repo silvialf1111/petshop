@@ -3,6 +3,26 @@
 Petshop online con envíos a los 25 departamentos del Perú: catálogo con 10 productos,
 mini-blog de consejos, sección de video, planes de suscripción y carrito de compras.
 
+**Stack:** HTML · CSS · JavaScript (sin frameworks) · Node.js · Express · MySQL
+
+> ⚠️ **Proyecto demo con fines de portafolio.** La marca, los productos, las cifras y las
+> reseñas son ficticios. No se procesan pagos ni pedidos reales.
+
+---
+
+## Qué resuelve este proyecto
+
+Más allá de la tienda en sí, estos son los problemas que tuve que resolver:
+
+| Problema | Cómo lo resolví |
+|---|---|
+| Que la web no se rompa si el servidor está caído | Una capa `API` que detecta el backend al arrancar y, si no responde, usa el catálogo local. La tienda nunca se ve rota. |
+| Que nadie pueda alterar los precios desde el navegador | El servidor ignora los montos que envía el cliente: busca los precios reales en MySQL y recalcula subtotal, descuento y envío. |
+| Que dos compras simultáneas no vendan el mismo stock | El pedido se guarda en una transacción con `SELECT … FOR UPDATE`, y si algo falla se revierte entero. |
+| Que el catálogo no se duplique en dos sitios | El script de carga lee los productos directamente del frontend, así hay una sola fuente de datos. |
+| Que administrar no requiera tocar código | Un panel web para agregar productos, ver pedidos y cambiar su estado. |
+| Que el envío se calcule bien en todo el Perú | Los 25 departamentos agrupados en 4 zonas tarifarias, con regla de envío gratis. |
+
 ---
 
 ## Estructura del proyecto

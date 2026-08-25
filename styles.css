@@ -572,3 +572,11 @@ section{scroll-margin-top:88px}
 .card-media,.post-media,.pd-media,.art-media,.ci-media{position:relative}
 code{background:rgba(0,0,0,.06);padding:2px 6px;border-radius:6px;font-size:.88em;font-family:ui-monospace,Consolas,monospace}
 .video-sec code{background:rgba(255,255,255,.1)}
+
+/* ---------- Nota de proyecto demo ---------- */
+.footer-nota{
+  margin-top:36px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+  border-radius:var(--r-md);padding:14px 18px;font-size:13px;line-height:1.6;
+  color:rgba(255,255,255,.62);
+}
+.footer-nota b{color:var(--brand);font-weight:900}
