@@ -41,6 +41,11 @@ Horizontal, 1200 × 900 px. Es la imagen grande de la portada.
 **Recomendación de video:** MP4 (H.264 + AAC), 1080p o 720p, menos de 40 MB para que cargue rápido.
 Grábalo en horizontal para el video principal y de 30 a 60 segundos para los clips de producto.
 
+> **Nota sobre Git:** las fotos `.jpg`/`.png` sí viajan en el repositorio, pero los
+> `.mp4` están excluidos en `.gitignore` porque pesan demasiado. Si clonas el proyecto,
+> copia los videos a mano en `media/video/`; mientras no estén, la web muestra el
+> marcador de posición y todo lo demás funciona igual.
+
 > ¿Quieres un clip en otro producto? Abre `script.js`, busca ese producto y escribe la ruta
 > en su campo `clip`. Si lo dejas en `""`, simplemente no se muestra.
 

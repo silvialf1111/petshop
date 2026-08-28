@@ -1,6 +1,7 @@
 node_modules/
 backend/.env
-media/**/*.jpg
-media/**/*.png
+
+# Las fotos (.jpg/.png) SÍ se versionan: son ligeras y la web las necesita.
+# Los videos no: pesan demasiado para Git. Colócalos a mano en media/video/
+# siguiendo la tabla de media/LEEME.md
 media/**/*.mp4
-!media/**/.gitkeep
