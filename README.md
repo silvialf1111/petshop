@@ -8,6 +8,15 @@ mini-blog de consejos, sección de video, planes de suscripción y carrito de co
 > ⚠️ **Proyecto demo con fines de portafolio.** La marca, los productos, las cifras y las
 > reseñas son ficticios. No se procesan pagos ni pedidos reales.
 
+**▶️ Demo en vivo:** https://silvialf1111.github.io/petshop/
+
+La demo corre **sin backend**: usa el catálogo local, así que se puede navegar el catálogo,
+filtrar, armar el carrito, suscribirse y llegar al checkout. Verás el aviso *"Datos locales
+(backend apagado)"* abajo a la izquierda — es el comportamiento previsto, no un fallo.
+
+> Las fotos y los videos todavía no están subidos (ver `media/LEEME.md`), por eso aparecen
+> los marcadores de posición con la ruta de cada archivo. El resto de la tienda funciona.
+
 ---
 
 ## Qué resuelve este proyecto

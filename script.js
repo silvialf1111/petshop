@@ -447,7 +447,15 @@ const ARTICULOS = [
    ============================================================ */
 
 const API = {
-  base: "http://localhost:3000/api",
+  /* De dónde pedir los datos.
+     - Abierto con doble clic o servido desde localhost → el backend vive en el puerto 3000.
+     - Publicado en un hosting (GitHub Pages, etc.) → mismo origen. Si no hay backend ahí,
+       init() lo detecta y la tienda sigue con el catálogo local, sin errores en consola. */
+  base: (() => {
+    const h = location.hostname;
+    if (!h || h === "localhost" || h === "127.0.0.1") return "http://localhost:3000/api";
+    return `${location.origin}/api`;
+  })(),
   online: false,
 
   /* Detecta si el backend está levantado. Si no, trabaja en modo local. */
